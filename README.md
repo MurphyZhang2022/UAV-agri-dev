@@ -1,4 +1,4 @@
-# Leveraging molecular structure and bioactivity with chemical language models for drug design
+# Œﬁ»Àª˙-≈©“µ÷∏ ˝-”¶”√”⁄ ©∑ 
 
 ## Table of Contents
 1. [Description](#Description)
@@ -15,7 +15,7 @@ Supporting code for the paper ¬´Leveraging molecular structure and bioactivity w
 
 [Preprint version](https://chemrxiv.org/engage/chemrxiv/article-details/615580ced1fc334326f9356e)   
 
-**Abstract of the paper**: Generative chemical language models (CLMs) can be used for de novo molecular structure generation. These CLMs learn from the structural information of known molecules to generate new ones. In this paper, we show that ‚Äúhybrid‚Äù CLMs can additionally leverage the bioactivity information available for the training compounds. To computationally design ligands of phosphoinositide 3-kinase gamma (PI3KŒ≥), we created a large collection of virtual molecules with a generative CLM. This primary virtual compound library was further refined using a CLM-based classifier for bioactivity prediction. This second hybrid CLM was pretrained with patented molecular structures and fine-tuned with known PI3KŒ≥ binders and non-binders by transfer learning. Several of the computer-generated molecular designs were commercially available, which allowed for fast prescreening and preliminary experimental validation. A new PI3KŒ≥ ligand with sub-micromolar activity was identified. The results positively advocate hybrid CLMs for virtual compound screening and activity-focused molecular design in low-data situations.
+**Abstract of the paper**: G.
 
 
 ### Requirements<a name="Requirements"></a>
@@ -25,31 +25,31 @@ First, you need to [clone the repository](https://docs.github.com/en/github/crea
 ```
 git clone git@github.com:ETHmodlab/hybridCLMs.git
 ```
-Then, you can run the following command, which will create a conda virtual environment and install all the needed packages (if you don't have conda, you can follow the instructions to install it [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)).
+Then, you can .
 
 ```
 cd hybridCLMs/
 conda env create -f environment.yml
 ```
 
-Once the installation is done, you can activate the virtual conda environment for this project:
+O:
 
 ```
 conda activate hybrid
 ```
-Please note that you will need to activate this virtual conda environment every time you want to use this project. 
+P. 
 
 ### How to run an experiment<a name="Run"></a>
 
 You can run an example experiment based on the data used in the paper by following the procedure described in A and B.
 
-Note: we provide the pretrained weights for both the [CLM](https://github.com/michael1788/hybridCLMs/tree/main/pretrained_models) and the [E-CLM](https://github.com/michael1788/hybridCLMs/tree/main/pretrained_models). You can therefore skip steps A1, A2, and B1 if you do not want to repeat the whole experiment, or if you do not have access to at least one GPU.
+Note: we p.
 
 A. Generate the focused chemical library
 
-We start by generating the focused virtual chemical library in part A.
+We .
 
-A1. Process the data to train the chemical language model (CLM):
+A1. Process the data :
 ```
 cd experiments/
 sh run_processing.sh configfiles/clm/A01_clm.ini
@@ -147,8 +147,4 @@ The results of the ensemble prediction can be found in a *.csv* file: *hybridCLM
 
 ### Address<a name="Address"></a>
 MODLAB   
-ETH Zurich   
-Inst. of Pharm. Sciences   
-HCI¬†H¬†413   
-Vladimir-‚ÄãPrelog-Weg 4   
-CH-‚Äã8093 Zurich   
+ 
